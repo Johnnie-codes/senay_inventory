@@ -1,0 +1,17 @@
+# Odoo
+*.pyc
+*.pyo
+*~
+.DS_Store
+.vscode/
+.idea/
+
+# Custom Addons Data
+filestore/
+sessions/
+
+# Odoo Server Config
+# odoo.conf
+
+# Log files
+*.log
